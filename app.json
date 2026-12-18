@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Network Osama",
+    "slug": "network-osama",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0a1628",
+    "android": {
+      "package": "com.networkosama.app",
+      "permissions": [
+        "ACCESS_NETWORK_STATE",
+        "READ_PHONE_STATE"
+      ]
+    }
+  }
+}
